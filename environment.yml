@@ -1,0 +1,9 @@
+name: minimizer-jaccard
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.4
+  - pandas=3.0
+  - matplotlib=3.10
+  - certifi
